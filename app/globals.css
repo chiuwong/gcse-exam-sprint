@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-tka-cream text-tka-navy;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-gray-100; }
+  ::-webkit-scrollbar-thumb { @apply bg-tka-navy/30 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-tka-navy/60; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-tka-gold text-tka-navy font-semibold px-4 py-2 rounded-lg
+           hover:bg-tka-gold-light transition-colors duration-150;
+  }
+  .btn-ghost {
+    @apply border border-tka-navy/20 text-tka-navy px-4 py-2 rounded-lg
+           hover:bg-tka-navy/5 transition-colors duration-150;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-tka-navy/10;
+  }
+}

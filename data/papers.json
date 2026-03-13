@@ -1,0 +1,439 @@
+{
+  "subjects": [
+    {
+      "id": "geography",
+      "name": "Geography",
+      "examBoard": "Edexcel B",
+      "icon": "🌍",
+      "colorClass": "bg-emerald-700",
+      "type": "paper",
+      "papers": [
+        {
+          "year": 2024,
+          "components": [
+            { "id": "geo-2024-p1", "title": "Paper 1: Global Geographical Issues",        "paperNumber": 1, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202024%20QP%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202024%20MS%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2024-p2", "title": "Paper 2: UK Geographical Issues",            "paperNumber": 2, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202024%20QP%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202024%20MS%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2024-p3", "title": "Paper 3: People and Environment Issues",    "paperNumber": 3, "maxScore": 64, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202024%20QP%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202024%20MS%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" }
+          ]
+        },
+        {
+          "year": 2023,
+          "components": [
+            { "id": "geo-2023-p1", "title": "Paper 1: Global Geographical Issues",        "paperNumber": 1, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202023%20QP%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202023%20MS%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2023-p2", "title": "Paper 2: UK Geographical Issues",            "paperNumber": 2, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202023%20QP%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202023%20MS%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2023-p3", "title": "Paper 3: People and Environment Issues",    "paperNumber": 3, "maxScore": 64, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202023%20QP%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202023%20MS%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" }
+          ]
+        },
+        {
+          "year": 2022,
+          "components": [
+            { "id": "geo-2022-p1", "title": "Paper 1: Global Geographical Issues",        "paperNumber": 1, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202022%20QP%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202022%20MS%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2022-p2", "title": "Paper 2: UK Geographical Issues",            "paperNumber": 2, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202022%20QP%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202022%20MS%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2022-p3", "title": "Paper 3: People and Environment Issues",    "paperNumber": 3, "maxScore": 64, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202022%20QP%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202022%20MS%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" }
+          ]
+        },
+        {
+          "year": 2019,
+          "components": [
+            { "id": "geo-2019-p1", "title": "Paper 1: Global Geographical Issues",        "paperNumber": 1, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202019%20QP%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-1/June%202019%20MS%20-%20Paper%201%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2019-p2", "title": "Paper 2: UK Geographical Issues",            "paperNumber": 2, "maxScore": 94, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202019%20QP%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-2/June%202019%20MS%20-%20Paper%202%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" },
+            { "id": "geo-2019-p3", "title": "Paper 3: People and Environment Issues",    "paperNumber": 3, "maxScore": 64, "qpUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202019%20QP%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/Geography/GCSE/Past-Papers/Edexcel-B/Paper-3/June%202019%20MS%20-%20Paper%203%20Edexcel%20%28B%29%20Geography%20GCSE.pdf" }
+          ]
+        }
+      ],
+      "trending2026": [
+        { "topic": "Tropical cyclones & storm surges (P1)", "reason": "A perennial high-value 8-mark topic — formation, human impacts, and preparedness appear in nearly every series." },
+        { "topic": "Climate change — enhanced greenhouse effect (P1)", "reason": "Examined almost every cycle; natural vs. human causes and global atmospheric circulation are core to Paper 1." },
+        { "topic": "Megacity case study e.g. Lagos (P1)", "reason": "Urban growth, informal economies, and housing challenges recur regularly as extended-response anchors." },
+        { "topic": "Coastal change & management (P2)", "reason": "Erosion/deposition processes and hard vs. soft engineering are a consistent high-frequency option topic." },
+        { "topic": "Paper 2 is 15 mins longer in 2026", "reason": "Pearson confirmed Paper 2 increases from 1h 30m to 1h 45m from May/June 2026 — use the extra time on 8-mark questions." }
+      ]
+    },
+
+    {
+      "id": "history",
+      "name": "History",
+      "examBoard": "Edexcel",
+      "icon": "📜",
+      "colorClass": "bg-amber-700",
+      "type": "paper",
+      "papers": [
+        {
+          "year": 2024,
+          "components": [
+            { "id": "his-2024-p1",  "title": "Paper 1: Crime & Punishment in Britain c1000–present", "paperNumber": 1, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202024%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202024%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2024-p2a", "title": "Paper 2: Superpower Relations & the Cold War 1941–91", "paperNumber": 2, "maxScore": 32, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2024-p2b", "title": "Paper 2: Early Elizabethan England 1558–88",           "paperNumber": 2, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2024-p3",  "title": "Paper 3: Weimar & Nazi Germany 1918–39",               "paperNumber": 3, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202024%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202024%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf" }
+          ]
+        },
+        {
+          "year": 2023,
+          "components": [
+            { "id": "his-2023-p1",  "title": "Paper 1: Crime & Punishment in Britain c1000–present", "paperNumber": 1, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202023%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202023%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2023-p2a", "title": "Paper 2: Superpower Relations & the Cold War 1941–91", "paperNumber": 2, "maxScore": 32, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2023-p2b", "title": "Paper 2: Early Elizabethan England 1558–88",           "paperNumber": 2, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2023-p3",  "title": "Paper 3: Weimar & Nazi Germany 1918–39",               "paperNumber": 3, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202023%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202023%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf" }
+          ]
+        },
+        {
+          "year": 2022,
+          "components": [
+            { "id": "his-2022-p1",  "title": "Paper 1: Crime & Punishment in Britain c1000–present", "paperNumber": 1, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202022%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202022%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2022-p2a", "title": "Paper 2: Superpower Relations & the Cold War 1941–91", "paperNumber": 2, "maxScore": 32, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2022-p2b", "title": "Paper 2: Early Elizabethan England 1558–88",           "paperNumber": 2, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2022-p3",  "title": "Paper 3: Weimar & Nazi Germany 1918–39",               "paperNumber": 3, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202022%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202022%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf" }
+          ]
+        },
+        {
+          "year": 2019,
+          "components": [
+            { "id": "his-2019-p1",  "title": "Paper 1: Crime & Punishment in Britain c1000–present", "paperNumber": 1, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202019%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202019%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2019-p2a", "title": "Paper 2: Superpower Relations & the Cold War 1941–91", "paperNumber": 2, "maxScore": 32, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2019-p2b", "title": "Paper 2: Early Elizabethan England 1558–88",           "paperNumber": 2, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf" },
+            { "id": "his-2019-p3",  "title": "Paper 3: Weimar & Nazi Germany 1918–39",               "paperNumber": 3, "maxScore": 52, "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202019%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202019%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf" }
+          ]
+        }
+      ],
+      "trending2026": [
+        { "topic": "Conscientious objectors — Crime & Punishment (P1)", "reason": "Has never been the central focus of a full question across 2020–2025; most overdue modern case study in the thematic study." },
+        { "topic": "Witchcraft / Matthew Hopkins — Crime & Punishment (P1)", "reason": "Only appeared as a minor 4-mark comparison in 2024; a full 12- or 16-mark question is considered overdue." },
+        { "topic": "Women in Nazi Germany (P3)", "reason": "Described by analysts as 'extremely likely' — underexamined relative to its specification weight across recent series." },
+        { "topic": "Stresemann's economic recovery — Weimar (P3)", "reason": "Has not been a central focus since 2020; six years is a long gap for such a central specification topic." },
+        { "topic": "The Munich Putsch — Weimar (P3)", "reason": "A pivotal turning point identified as a 'missing link' — hasn't featured as a main question for a long time." }
+      ]
+    },
+
+    {
+      "id": "physics",
+      "name": "Physics",
+      "examBoard": "AQA Trilogy",
+      "icon": "⚡",
+      "colorClass": "bg-blue-700",
+      "type": "paper",
+      "papers": [
+        {
+          "year": 2024,
+          "components": [
+            { "id": "phy-2024-p1", "title": "Paper 1: Topics 1–4 (Energy, Electricity, Particle Model, Atomic Structure)", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://cdn.sanity.io/files/p28bar15/green/6bc73d7ee5c5c33db434ba1bdd6bb006578ac679.pdf", "msUrl": "https://cdn.sanity.io/files/p28bar15/green/ab48272f1bad887b0bcc74b44de2675731a7ca48.pdf",
+              "drillQuestions": [
+                { "id": "phy-d1", "topic": "Energy", "question": "A 2 kg ball is dropped from a height of 5 m. Calculate its kinetic energy just before it hits the ground. (g = 10 m/s²)", "markScheme": "GPE = mgh = 2 × 10 × 5 = 100 J. KE = GPE = 100 J ✓✓", "marks": 2 },
+                { "id": "phy-d2", "topic": "Electricity", "question": "A resistor has a potential difference of 12 V across it and a current of 3 A. Calculate its resistance.", "markScheme": "R = V/I = 12/3 = 4 Ω ✓", "marks": 1 },
+                { "id": "phy-d3", "topic": "Particle Model", "question": "Explain why a gas exerts pressure on the walls of its container.", "markScheme": "Gas particles move randomly and collide with the walls ✓. Each collision exerts a force on the wall ✓. Many collisions per second create a net pressure ✓.", "marks": 3 }
+              ]
+            },
+            { "id": "phy-2024-p2", "title": "Paper 2: Topics 5–8 (Forces, Waves, Magnetism, Space)", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://cdn.sanity.io/files/p28bar15/green/b74391e3188d4abd577000fabd5d7b3f6d615f43.pdf", "msUrl": "https://cdn.sanity.io/files/p28bar15/green/c6617de319539abb27a2e273c2c6620f1c249baa.pdf",
+              "drillQuestions": [
+                { "id": "phy-d4", "topic": "Forces", "question": "A car of mass 1200 kg accelerates from 0 to 20 m/s in 8 s. Calculate the resultant force.", "markScheme": "a = (20-0)/8 = 2.5 m/s² ✓. F = ma = 1200 × 2.5 = 3000 N ✓✓", "marks": 3 },
+                { "id": "phy-d5", "topic": "Waves", "question": "A wave has a frequency of 50 Hz and a wavelength of 4 m. Calculate its speed.", "markScheme": "v = fλ = 50 × 4 = 200 m/s ✓", "marks": 1 }
+              ]
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "components": [
+            { "id": "phy-2023-p1", "title": "Paper 1: Topics 1–4", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464P1H-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464P1H-MS-JUN23.PDF" },
+            { "id": "phy-2023-p2", "title": "Paper 2: Topics 5–8", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464P2H-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464P2H-MS-JUN23.PDF" }
+          ]
+        },
+        {
+          "year": 2022,
+          "components": [
+            { "id": "phy-2022-p1", "title": "Paper 1: Topics 1–4", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464P1H-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464P1H-MS-JUN22.PDF" },
+            { "id": "phy-2022-p2", "title": "Paper 2: Topics 5–8", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464P2H-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464P2H-MS-JUN22.PDF" }
+          ]
+        },
+        {
+          "year": 2019,
+          "components": [
+            { "id": "phy-2019-p1", "title": "Paper 1: Topics 1–4", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464P1H-QP-JUN19.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464P1H-W-MS-JUN19.PDF" },
+            { "id": "phy-2019-p2", "title": "Paper 2: Topics 5–8", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464P2H-QP-JUN19.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464P2H-W-MS-JUN19.PDF" }
+          ]
+        }
+      ],
+      "trending2026": [
+        { "topic": "Nuclear radiation & half-life calculations (P1 T4)", "reason": "Consistently high-frequency — half-life graphs, alpha/beta/gamma properties, and nuclear equations appear in nearly every series." },
+        { "topic": "Specific heat capacity required practical (P1 T1)", "reason": "Calculation of energy transferred, efficiency, and the SHC practical are recurrent 6-mark targets." },
+        { "topic": "Velocity-time graphs & momentum (P2 T5)", "reason": "Newton's laws and motion graph calculations are high-mark, high-frequency Paper 2 questions every year." },
+        { "topic": "Circuit calculations — resistance/current/voltage (P1 T2)", "reason": "Examiners report students frequently lose marks on multi-step circuit calculations; a reliable exam staple." },
+        { "topic": "Full equations sheet from 2025 onwards", "reason": "AQA now provides all equations — expect more application/reasoning questions rather than formula recall." }
+      ]
+    },
+
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "examBoard": "AQA Trilogy",
+      "icon": "🧪",
+      "colorClass": "bg-purple-700",
+      "type": "paper",
+      "papers": [
+        {
+          "year": 2024,
+          "components": [
+            { "id": "chem-2024-p1", "title": "Paper 1: Topics 1–5 (Atomic Structure, Bonding, Quantitative, Chemical Changes, Energy)", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://cdn.sanity.io/files/p28bar15/green/34a8dd618ffda76af96f306062f05253719fc8a4.pdf", "msUrl": "https://cdn.sanity.io/files/p28bar15/green/e3dcb4e72a6c8a2f6cfc37281cc757bf056f2b07.pdf",
+              "drillQuestions": [
+                { "id": "chem-d1", "topic": "Atomic Structure", "question": "An atom has 17 protons and 18 neutrons. State its mass number and atomic number.", "markScheme": "Atomic number = 17 ✓. Mass number = 17 + 18 = 35 ✓.", "marks": 2 },
+                { "id": "chem-d2", "topic": "Quantitative Chemistry", "question": "Calculate the Mr of H₂SO₄. (H=1, S=32, O=16)", "markScheme": "Mr = (2×1) + 32 + (4×16) = 2 + 32 + 64 = 98 ✓", "marks": 1 }
+              ]
+            },
+            { "id": "chem-2024-p2", "title": "Paper 2: Topics 6–10 (Rates, Equilibria, Organic, Analysis, Atmosphere)", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://cdn.sanity.io/files/p28bar15/green/caec3d1a8e1420448e19a1d0a1ab43106341a679.pdf", "msUrl": "https://cdn.sanity.io/files/p28bar15/green/98daa775e1411bae7e7b14a572921443ae8a3505.pdf",
+              "drillQuestions": [
+                { "id": "chem-d3", "topic": "Rates of Reaction", "question": "State three ways to increase the rate of a reaction.", "markScheme": "Any three from: increase temperature ✓, increase concentration ✓, increase surface area ✓, add a catalyst ✓, increase pressure (gases) ✓.", "marks": 3 }
+              ]
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "components": [
+            { "id": "chem-2023-p1", "title": "Paper 1: Topics 1–5", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464C1H-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464C1H-MS-JUN23.PDF" },
+            { "id": "chem-2023-p2", "title": "Paper 2: Topics 6–10", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464C2H-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464C2H-MS-JUN23.PDF" }
+          ]
+        },
+        {
+          "year": 2022,
+          "components": [
+            { "id": "chem-2022-p1", "title": "Paper 1: Topics 1–5", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464C1H-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464C1H-MS-JUN22.PDF" },
+            { "id": "chem-2022-p2", "title": "Paper 2: Topics 6–10", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464C2H-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464C2H-MS-JUN22.PDF" }
+          ]
+        },
+        {
+          "year": 2019,
+          "components": [
+            { "id": "chem-2019-p1", "title": "Paper 1: Topics 1–5", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464C1H-QP-JUN19.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464C1H-W-MS-JUN19.PDF" },
+            { "id": "chem-2019-p2", "title": "Paper 2: Topics 6–10", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464C2H-QP-JUN19.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464C2H-W-MS-JUN19.PDF" }
+          ]
+        }
+      ],
+      "trending2026": [
+        { "topic": "Electrolysis — molten & aqueous solutions (P2 T6)", "reason": "Near-certain higher-mark question every year; cathode/anode rules and predicting products in aqueous solutions are a flagship topic." },
+        { "topic": "Atom economy & percentage yield calculations (P1 T3)", "reason": "Flagged by Primrose Kitten as a likely Higher-only calculation question; industrial efficiency reasoning recurs regularly." },
+        { "topic": "Organic chemistry — cracking, polymers, alcohols (P2 T7)", "reason": "Crude oil fractions, addition/condensation polymers, and combustion equations are consistently tested each series." },
+        { "topic": "Rates of reaction — collision theory & graphs (P2 T6)", "reason": "Factors affecting rate and interpreting rate graphs appear in almost every Paper 2." },
+        { "topic": "Hydrogen fuel cells & bond enthalpies (P2)", "reason": "Electrode equations, environmental benefits, and bond energy calculations have appeared irregularly and are due increased attention." }
+      ]
+    },
+
+    {
+      "id": "biology",
+      "name": "Biology",
+      "examBoard": "AQA Trilogy",
+      "icon": "🧬",
+      "colorClass": "bg-green-700",
+      "type": "paper",
+      "papers": [
+        {
+          "year": 2024,
+          "components": [
+            { "id": "bio-2024-p1", "title": "Paper 1: Topics 1–4 (Cell Biology, Organisation, Infection, Bioenergetics)", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://cdn.sanity.io/files/p28bar15/green/6096e5f6035fb604a7ed66fdcccf6a7e3ceec505.pdf", "msUrl": "https://cdn.sanity.io/files/p28bar15/green/8fc71395d1f56c970f944e7d19868f60431eb24b.pdf",
+              "drillQuestions": [
+                { "id": "bio-d1", "topic": "Cell Biology", "question": "State two differences between a plant cell and an animal cell.", "markScheme": "Any two from: plant cells have a cell wall ✓, chloroplasts ✓, permanent vacuole ✓ (animal cells do not).", "marks": 2 },
+                { "id": "bio-d2", "topic": "Bioenergetics", "question": "Write the word equation for aerobic respiration.", "markScheme": "Glucose + Oxygen → Carbon dioxide + Water (+ energy released) ✓", "marks": 1 }
+              ]
+            },
+            { "id": "bio-2024-p2", "title": "Paper 2: Topics 5–7 (Homeostasis, Inheritance, Ecology)", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://cdn.sanity.io/files/p28bar15/green/1265e09106910a480ff4c882b8a5888cbe2ac518.pdf", "msUrl": "https://cdn.sanity.io/files/p28bar15/green/ccae730cf19f9be6d897b41b9fb085ee2545b333.pdf",
+              "drillQuestions": [
+                { "id": "bio-d3", "topic": "Homeostasis", "question": "What is the role of insulin in blood glucose regulation?", "markScheme": "Insulin is released by the pancreas ✓ when blood glucose is too high ✓. It causes cells (liver/muscle) to take up glucose and convert it to glycogen ✓.", "marks": 3 },
+                { "id": "bio-d4", "topic": "Inheritance", "question": "What is meant by the term 'heterozygous'?", "markScheme": "Having two different alleles for a gene ✓.", "marks": 1 }
+              ]
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "components": [
+            { "id": "bio-2023-p1", "title": "Paper 1: Topics 1–4", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464B1H-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464B1H-MS-JUN23.PDF" },
+            { "id": "bio-2023-p2", "title": "Paper 2: Topics 5–7", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464B2H-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-8464B2H-MS-JUN23.PDF" }
+          ]
+        },
+        {
+          "year": 2022,
+          "components": [
+            { "id": "bio-2022-p1", "title": "Paper 1: Topics 1–4", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464B1H-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464B1H-MS-JUN22.PDF" },
+            { "id": "bio-2022-p2", "title": "Paper 2: Topics 5–7", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464B2H-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-8464B2H-MS-JUN22.PDF" }
+          ]
+        },
+        {
+          "year": 2019,
+          "components": [
+            { "id": "bio-2019-p1", "title": "Paper 1: Topics 1–4", "paperNumber": 1, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464B1H-QP-JUN19.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464B1H-W-MS-JUN19.PDF" },
+            { "id": "bio-2019-p2", "title": "Paper 2: Topics 5–7", "paperNumber": 2, "maxScore": 70, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464B2H-QP-JUN19.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-8464B2H-W-MS-JUN19.PDF" }
+          ]
+        }
+      ],
+      "trending2026": [
+        { "topic": "Photosynthesis — limiting factors & rate experiments (P1 T4)", "reason": "Flagged as the 'cornerstone of plant biology' — limiting factor graphs and light intensity calculations appear in nearly every series." },
+        { "topic": "Infection & response — pathogens, immune system (P1 T3)", "reason": "Physical barriers, phagocytes, lymphocytes, and antibodies are high-frequency 6-mark targets every cycle." },
+        { "topic": "Genetics / Punnett squares & genetic disorders (P2 T6)", "reason": "Near-certain appearance; students regularly lose marks on monohybrid cross diagrams — a must-practise topic." },
+        { "topic": "Homeostasis — blood glucose & insulin regulation (P2 T5)", "reason": "Type 1 vs. Type 2 diabetes and negative feedback loops are consistently tested and a common 6-mark question." },
+        { "topic": "Stem cells & mitosis (P1 T1)", "reason": "Embryonic vs. adult stem cells and therapeutic uses generate both short-answer and ethics-based questions regularly." }
+      ]
+    },
+
+    {
+      "id": "english",
+      "name": "English",
+      "examBoard": "AQA",
+      "icon": "📖",
+      "colorClass": "bg-rose-700",
+      "type": "paper",
+      "papers": [
+        {
+          "year": 2024,
+          "components": [
+            { "id": "eng-lang-2024-p1", "title": "Language Paper 1: Explorations in Creative Reading & Writing", "paperNumber": 1, "maxScore": 80, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-1/QP/June%202024%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-1/MS/June%202024%20MS.pdf" },
+            { "id": "eng-lang-2024-p2", "title": "Language Paper 2: Writers' Viewpoints & Perspectives",      "paperNumber": 2, "maxScore": 80, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-2/QP/June%202024%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-2/MS/June%202024%20MS.pdf" },
+            { "id": "eng-lit-2024-p1",  "title": "Literature Paper 1: Shakespeare & 19th-Century Novel",       "paperNumber": 1, "maxScore": 64, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-1/QP/June%202024%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-1/MS/June%202024%20MS.pdf" },
+            { "id": "eng-lit-2024-p2",  "title": "Literature Paper 2: Modern Texts & Poetry",                  "paperNumber": 2, "maxScore": 96, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-2/QP/June%202024%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-2/MS/June%202024%20MS.pdf" }
+          ]
+        },
+        {
+          "year": 2023,
+          "components": [
+            { "id": "eng-lang-2023-p1", "title": "Language Paper 1: Explorations in Creative Reading & Writing", "paperNumber": 1, "maxScore": 80, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-MS-JUN23.PDF" },
+            { "id": "eng-lang-2023-p2", "title": "Language Paper 2: Writers' Viewpoints & Perspectives",      "paperNumber": 2, "maxScore": 80, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-MS-JUN23.PDF" },
+            { "id": "eng-lit-2023-p1",  "title": "Literature Paper 1: Shakespeare & 19th-Century Novel",       "paperNumber": 1, "maxScore": 64, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87021-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87021-MS-JUN23.PDF" },
+            { "id": "eng-lit-2023-p2",  "title": "Literature Paper 2: Modern Texts & Poetry",                  "paperNumber": 2, "maxScore": 96, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87022-QP-JUN23.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87022-MS-JUN23.PDF" }
+          ]
+        },
+        {
+          "year": 2022,
+          "components": [
+            { "id": "eng-lang-2022-p1", "title": "Language Paper 1: Explorations in Creative Reading & Writing", "paperNumber": 1, "maxScore": 80, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-MS-JUN22.PDF" },
+            { "id": "eng-lang-2022-p2", "title": "Language Paper 2: Writers' Viewpoints & Perspectives",      "paperNumber": 2, "maxScore": 80, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-MS-JUN22.PDF" },
+            { "id": "eng-lit-2022-p1",  "title": "Literature Paper 1: Shakespeare & 19th-Century Novel",       "paperNumber": 1, "maxScore": 64, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87021-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87021-MS-JUN22.PDF" },
+            { "id": "eng-lit-2022-p2",  "title": "Literature Paper 2: Modern Texts & Poetry",                  "paperNumber": 2, "maxScore": 96, "qpUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87022-QP-JUN22.PDF", "msUrl": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87022-MS-JUN22.PDF" }
+          ]
+        },
+        {
+          "year": 2019,
+          "components": [
+            { "id": "eng-lang-2019-p1", "title": "Language Paper 1: Explorations in Creative Reading & Writing", "paperNumber": 1, "maxScore": 80, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-1/QP/June%202019%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-1/MS/June%202019%20MS.pdf" },
+            { "id": "eng-lang-2019-p2", "title": "Language Paper 2: Writers' Viewpoints & Perspectives",      "paperNumber": 2, "maxScore": 80, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-2/QP/June%202019%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Language/GCSE/Past-Papers/AQA/Paper-2/MS/June%202019%20MS.pdf" },
+            { "id": "eng-lit-2019-p1",  "title": "Literature Paper 1: Shakespeare & 19th-Century Novel",       "paperNumber": 1, "maxScore": 64, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-1/QP/June%202019%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-1/MS/June%202019%20MS.pdf" },
+            { "id": "eng-lit-2019-p2",  "title": "Literature Paper 2: Modern Texts & Poetry",                  "paperNumber": 2, "maxScore": 96, "qpUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-2/QP/June%202019%20QP.pdf", "msUrl": "https://pmt.physicsandmathstutor.com/download/English-Literature/GCSE/Past-Papers/AQA/Paper-2/MS/June%202019%20MS.pdf" }
+          ]
+        }
+      ],
+      "trending2026": [
+        { "topic": "Macbeth — Guilt or Loyalty (Lit P1)", "reason": "Analysis of 2017–2024 papers shows guilt and loyalty have never been standalone question themes; deception is also unexplored. Gender-focused questions considered less likely after dominating recent years." },
+        { "topic": "An Inspector Calls — Sheila or Eric focus (Lit P2)", "reason": "After heavy focus on social responsibility / Goole as moral catalyst, a character-specific question on the younger generation is predicted for 2026." },
+        { "topic": "Power & Conflict Poetry — Storm on the Island / Tissue / Checking Out Me History (Lit P2)", "reason": "Frequency analysis identifies these as poems not recently named in the extract question; cycle suggests they are overdue." },
+        { "topic": "Language P1 Q3 — Structure analysis", "reason": "Students consistently confuse structure with language analysis; examiners flag this as the most commonly lost marks on Paper 1." },
+        { "topic": "Language P2 Q5 — Persuasive writing", "reason": "The writing task links to the reading texts' theme — practise a range of viewpoints (environment, technology, social issues) as these recur most often." }
+      ]
+    },
+
+    {
+      "id": "spanish",
+      "name": "Spanish",
+      "examBoard": "AQA",
+      "icon": "🇪🇸",
+      "colorClass": "bg-yellow-600",
+      "type": "paper",
+      "papers": [
+        {
+          "year": 2024,
+          "components": [
+            { "id": "spa-2024-listen", "title": "Listening (Higher)", "paperNumber": 1, "maxScore": 50, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2024-read",   "title": "Reading (Higher)",   "paperNumber": 2, "maxScore": 60, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2024-write",  "title": "Writing (Higher)",   "paperNumber": 3, "maxScore": 60, "qpUrl": "", "msUrl": "" }
+          ]
+        },
+        {
+          "year": 2023,
+          "components": [
+            { "id": "spa-2023-listen", "title": "Listening (Higher)", "paperNumber": 1, "maxScore": 50, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2023-read",   "title": "Reading (Higher)",   "paperNumber": 2, "maxScore": 60, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2023-write",  "title": "Writing (Higher)",   "paperNumber": 3, "maxScore": 60, "qpUrl": "", "msUrl": "" }
+          ]
+        },
+        {
+          "year": 2022,
+          "components": [
+            { "id": "spa-2022-listen", "title": "Listening (Higher)", "paperNumber": 1, "maxScore": 50, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2022-read",   "title": "Reading (Higher)",   "paperNumber": 2, "maxScore": 60, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2022-write",  "title": "Writing (Higher)",   "paperNumber": 3, "maxScore": 60, "qpUrl": "", "msUrl": "" }
+          ]
+        },
+        {
+          "year": 2019,
+          "components": [
+            { "id": "spa-2019-listen", "title": "Listening (Higher)", "paperNumber": 1, "maxScore": 50, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2019-read",   "title": "Reading (Higher)",   "paperNumber": 2, "maxScore": 60, "qpUrl": "", "msUrl": "" },
+            { "id": "spa-2019-write",  "title": "Writing (Higher)",   "paperNumber": 3, "maxScore": 60, "qpUrl": "", "msUrl": "" }
+          ]
+        }
+      ],
+      "trending2026": [
+        { "topic": "NEW SPEC — first exam 2026 (no past papers yet)", "reason": "This is an entirely new AQA specification. Topic predictions cannot be based on past exam cycling — revise all three themes fully." },
+        { "topic": "Environment & technology sub-topics (Theme 3)", "reason": "Teachers and revision resources consistently flag el medioambiente and la tecnología as likely to feature prominently in Reading and Writing tasks." },
+        { "topic": "Dictation task (Listening) — NEW skill", "reason": "Brand new component for 2026: audio sentence repeated three times, students must write it accurately. Requires specific practice — not tested before." },
+        { "topic": "Read Aloud (Speaking) — NEW format", "reason": "Students read a short text aloud then answer 4 examiner questions. No historical precedent; practise with timed read-aloud exercises." },
+        { "topic": "Photo description (Writing) — 5 sentences", "reason": "New writing task using a photo prompt with prescribed vocabulary. Practise describing people, places, and activities in Spanish." }
+      ]
+    },
+
+    {
+      "id": "art",
+      "name": "Art",
+      "examBoard": "Edexcel",
+      "icon": "🎨",
+      "colorClass": "bg-pink-600",
+      "type": "art",
+      "portfolioItems": [
+        {
+          "id": "art-theme-research",
+          "title": "Theme Research & Mood Board",
+          "description": "Initial research into chosen theme. Collect at least 6 artist references with written analysis.",
+          "deadline": "2026-02-01",
+          "completed": false
+        },
+        {
+          "id": "art-artist-studies",
+          "title": "Artist Studies (min. 3)",
+          "description": "Detailed studies responding to chosen artists. Show influence on your own work.",
+          "deadline": "2026-02-28",
+          "completed": false
+        },
+        {
+          "id": "art-skills-experiments",
+          "title": "Skills & Media Experiments",
+          "description": "Experiment with at least 3 different media / techniques (e.g. pencil, paint, collage, digital).",
+          "deadline": "2026-03-14",
+          "completed": false
+        },
+        {
+          "id": "art-development",
+          "title": "Personal Development Work",
+          "description": "Develop ideas in your own personal direction. Show clear progression from experiments.",
+          "deadline": "2026-03-28",
+          "completed": false
+        },
+        {
+          "id": "art-final-outcome",
+          "title": "Final Outcome (Portfolio piece)",
+          "description": "Completed final artwork responding to your theme. Photographed and mounted.",
+          "deadline": "2026-04-04",
+          "completed": false
+        },
+        {
+          "id": "art-esa-prep",
+          "title": "ESA (Externally Set Assignment) Prep",
+          "description": "Preparatory studies for the 10-hour supervised ESA exam paper from AQA.",
+          "deadline": "2026-04-25",
+          "completed": false
+        },
+        {
+          "id": "art-esa-exam",
+          "title": "ESA Supervised Exam (10 hrs)",
+          "description": "The timed 10-hour Art exam. Ensure all materials are ready beforehand.",
+          "deadline": "2026-05-04",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}
