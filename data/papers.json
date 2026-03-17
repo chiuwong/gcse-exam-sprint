@@ -151,45 +151,67 @@
     {
       "id": "history",
       "name": "History",
-      "examBoard": "Edexcel",
+      "examBoard": "WJEC Eduqas",
       "icon": "📜",
       "colorClass": "bg-amber-700",
       "type": "paper",
+      "trending2026": [
+        {
+          "topic": "Nazi economic & social policies 1933–39",
+          "reason": "Germany 1G: examiner reports flag this as a recurring high-mark essay topic"
+        },
+        {
+          "topic": "Elizabethan religious settlement & threats",
+          "reason": "1B: Mary Queen of Scots and the Catholic threat appear almost every year"
+        },
+        {
+          "topic": "Civil rights movement 1955–68",
+          "reason": "2A: Montgomery Bus Boycott, MLK, and LBJ's legislation are core essay triggers"
+        },
+        {
+          "topic": "Witchcraft & changing attitudes to punishment",
+          "reason": "2E: Thematic change-over-time essays on witchcraft consistently appear"
+        },
+        {
+          "topic": "Weimar Republic instability 1919–23",
+          "reason": "1G: Hyperinflation and the Munich Putsch are frequently tested causation questions"
+        }
+      ],
       "papers": [
         {
           "year": 2024,
           "components": [
             {
-              "id": "his-2024-p1",
-              "title": "Paper 1: Crime & Punishment in Britain c1000–present",
+              "id": "his-2024-1b",
+              "title": "Component 1B: The Elizabethan Age 1558–1603",
               "paperNumber": 1,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202024%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202024%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202024%20QP%20-%201B.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202024%20MS%20-%201B.pdf"
             },
             {
-              "id": "his-2024-p2a",
-              "title": "Paper 2: Superpower Relations & the Cold War 1941–91",
+              "id": "his-2024-1g",
+              "title": "Component 1G: Germany in Transition 1919–1939",
+              "paperNumber": 1,
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202024%20QP%20-%201G.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202024%20MS%20-%201G.pdf"
+            },
+            {
+              "id": "his-2024-2a",
+              "title": "Component 2A: The Development of the USA 1929–2000",
               "paperNumber": 2,
-              "maxScore": 32,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202024%20QP%20-%202A.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202024%20MS%20-%202A.pdf"
             },
             {
-              "id": "his-2024-p2b",
-              "title": "Paper 2: Early Elizabethan England 1558–88",
+              "id": "his-2024-2e",
+              "title": "Component 2E: Changes in Crime & Punishment c.500–present",
               "paperNumber": 2,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202024%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf"
-            },
-            {
-              "id": "his-2024-p3",
-              "title": "Paper 3: Weimar & Nazi Germany 1918–39",
-              "paperNumber": 3,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202024%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202024%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 60,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202024%20QP%20-%202E.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202024%20MS%20-%202E.pdf"
             }
           ]
         },
@@ -197,36 +219,36 @@
           "year": 2023,
           "components": [
             {
-              "id": "his-2023-p1",
-              "title": "Paper 1: Crime & Punishment in Britain c1000–present",
+              "id": "his-2023-1b",
+              "title": "Component 1B: The Elizabethan Age 1558–1603",
               "paperNumber": 1,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202023%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202023%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202023%20QP%20-%201B.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202023%20MS%20-%201B.pdf"
             },
             {
-              "id": "his-2023-p2a",
-              "title": "Paper 2: Superpower Relations & the Cold War 1941–91",
+              "id": "his-2023-1g",
+              "title": "Component 1G: Germany in Transition 1919–1939",
+              "paperNumber": 1,
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202023%20QP%20-%201G.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202023%20MS%20-%201G.pdf"
+            },
+            {
+              "id": "his-2023-2a",
+              "title": "Component 2A: The Development of the USA 1929–2000",
               "paperNumber": 2,
-              "maxScore": 32,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202023%20QP%20-%202A.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202023%20MS%20-%202A.pdf"
             },
             {
-              "id": "his-2023-p2b",
-              "title": "Paper 2: Early Elizabethan England 1558–88",
+              "id": "his-2023-2e",
+              "title": "Component 2E: Changes in Crime & Punishment c.500–present",
               "paperNumber": 2,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202023%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf"
-            },
-            {
-              "id": "his-2023-p3",
-              "title": "Paper 3: Weimar & Nazi Germany 1918–39",
-              "paperNumber": 3,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202023%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202023%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 60,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202023%20QP%20-%202E.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202023%20MS%20-%202E.pdf"
             }
           ]
         },
@@ -234,36 +256,36 @@
           "year": 2022,
           "components": [
             {
-              "id": "his-2022-p1",
-              "title": "Paper 1: Crime & Punishment in Britain c1000–present",
+              "id": "his-2022-1b",
+              "title": "Component 1B: The Elizabethan Age 1558–1603",
               "paperNumber": 1,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202022%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202022%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202022%20QP%20-%201B.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202022%20MS%20-%201B.pdf"
             },
             {
-              "id": "his-2022-p2a",
-              "title": "Paper 2: Superpower Relations & the Cold War 1941–91",
+              "id": "his-2022-1g",
+              "title": "Component 1G: Germany in Transition 1919–1939",
+              "paperNumber": 1,
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202022%20QP%20-%201G.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202022%20MS%20-%201G.pdf"
+            },
+            {
+              "id": "his-2022-2a",
+              "title": "Component 2A: The Development of the USA 1929–2000",
               "paperNumber": 2,
-              "maxScore": 32,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202022%20QP%20-%202A.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202022%20MS%20-%202A.pdf"
             },
             {
-              "id": "his-2022-p2b",
-              "title": "Paper 2: Early Elizabethan England 1558–88",
+              "id": "his-2022-2e",
+              "title": "Component 2E: Changes in Crime & Punishment c.500–present",
               "paperNumber": 2,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202022%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf"
-            },
-            {
-              "id": "his-2022-p3",
-              "title": "Paper 3: Weimar & Nazi Germany 1918–39",
-              "paperNumber": 3,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202022%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202022%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 60,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202022%20QP%20-%202E.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202022%20MS%20-%202E.pdf"
             }
           ]
         },
@@ -271,60 +293,38 @@
           "year": 2019,
           "components": [
             {
-              "id": "his-2019-p1",
-              "title": "Paper 1: Crime & Punishment in Britain c1000–present",
+              "id": "his-2019-1b",
+              "title": "Component 1B: The Elizabethan Age 1558–1603",
               "paperNumber": 1,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202019%20QP%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-1/June%202019%20MS%20-%20Paper%201%20Option%2010%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202019%20QP%20-%201B.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202019%20MS%20-%201B.pdf"
             },
             {
-              "id": "his-2019-p2a",
-              "title": "Paper 2: Superpower Relations & the Cold War 1941–91",
+              "id": "his-2019-1g",
+              "title": "Component 1G: Germany in Transition 1919–1939",
+              "paperNumber": 1,
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/QP/June%202019%20QP%20-%201G.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-1/MS/June%202019%20MS%20-%201G.pdf"
+            },
+            {
+              "id": "his-2019-2a",
+              "title": "Component 2A: The Development of the USA 1929–2000",
               "paperNumber": 2,
-              "maxScore": 32,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20QP%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20MS%20-%20Paper%202%20Option%20P4%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 40,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202019%20QP%20-%202A.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202019%20MS%20-%202A.pdf"
             },
             {
-              "id": "his-2019-p2b",
-              "title": "Paper 2: Early Elizabethan England 1558–88",
+              "id": "his-2019-2e",
+              "title": "Component 2E: Changes in Crime & Punishment c.500–present",
               "paperNumber": 2,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20QP%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-2/June%202019%20MS%20-%20Paper%202%20Option%20B4%20Edexcel%20History%20GCSE.pdf"
-            },
-            {
-              "id": "his-2019-p3",
-              "title": "Paper 3: Weimar & Nazi Germany 1918–39",
-              "paperNumber": 3,
-              "maxScore": 52,
-              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202019%20QP%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf",
-              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/Edexcel/Paper-3/June%202019%20MS%20-%20Paper%203%20Option%2031%20Edexcel%20History%20GCSE.pdf"
+              "maxScore": 60,
+              "qpUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/QP/June%202019%20QP%20-%202E.pdf",
+              "msUrl": "https://pmt.physicsandmathstutor.com/download/History/GCSE/Past-Papers/WJEC-England/Component-2/MS/June%202019%20MS%20-%202E.pdf"
             }
           ]
-        }
-      ],
-      "trending2026": [
-        {
-          "topic": "Conscientious objectors — Crime & Punishment (P1)",
-          "reason": "Has never been the central focus of a full question across 2020–2025; most overdue modern case study in the thematic study."
-        },
-        {
-          "topic": "Witchcraft / Matthew Hopkins — Crime & Punishment (P1)",
-          "reason": "Only appeared as a minor 4-mark comparison in 2024; a full 12- or 16-mark question is considered overdue."
-        },
-        {
-          "topic": "Women in Nazi Germany (P3)",
-          "reason": "Described by analysts as 'extremely likely' — underexamined relative to its specification weight across recent series."
-        },
-        {
-          "topic": "Stresemann's economic recovery — Weimar (P3)",
-          "reason": "Has not been a central focus since 2020; six years is a long gap for such a central specification topic."
-        },
-        {
-          "topic": "The Munich Putsch — Weimar (P3)",
-          "reason": "A pivotal turning point identified as a 'missing link' — hasn't featured as a main question for a long time."
         }
       ]
     },
